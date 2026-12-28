@@ -11,7 +11,18 @@ I am a control engineer in Novi Sad, Serbia. I teach laboratory classes in Digit
 
 Every pixel above is a [simulated pendulum](figure/field.py), up to 340,000 of them. Only the ones inside my name have a controller, so the name stands up out of the chaos and recovers when it is pushed. The others are coupled to their neighbours by a weak drag, which keeps the waves smooth. On [my site](https://konstantin-malesevic.vercel.app) the simulation is live: you can push it yourself, or switch the controllers off.
 
-## One of them, up close
+## The workshop
+
+<a href="https://konstantin-malesevic.vercel.app">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="figure/workshop.jpg">
+    <img src="figure/workshop.webp" width="100%" alt="Computer animation. In a large workshop white letters sort themselves into the name Konstantin Malešević, a rover brings a robot arm, and the arm puts the accents in place.">
+  </picture>
+</a>
+
+A rover, a small car, a conveyor and a robot arm put my name together. This is computer animation, made from the ideas of my projects. The whole film and more of the workshop are on [my site](https://konstantin-malesevic.vercel.app).
+
+## One pendulum, up close
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="figure/pendulum-dark-narrow.svg">
@@ -35,7 +46,7 @@ In these laboratory exercises students write a PID controller in C and close the
 
 ## Reinforcement learning for driving, B.Sc. thesis
 
-Four algorithms learned to follow a planned route through a city in the CARLA simulator, stay in the lane and stop at red lights. Each had about 150,000 training steps. This is how [every evaluation drive](figure/thesis_evaluation.csv) ended:
+Four algorithms were trained to follow a planned route through a city in the CARLA simulator, stay in the lane and stop at red lights. Each had about 150,000 training steps. This is how [every evaluation drive](figure/thesis_evaluation.csv) ended:
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="figure/drives-dark-narrow.svg">
