@@ -55,4 +55,4 @@ SAC and PPO failed mostly at red lights. TD3 ran none, but it ran out of time in
 | 2025 | European Rover Challenge, ROS 2 navigation | 7th of more than 80 teams, with NSpace |
 | 2025 | EESTech Challenge, gripper with PID and fuzzy control | 4th in the European final, after 1st in the local round with a thermostat |
 
-[Site and CV](https://konstantin-malesevic.vercel.app) · [LinkedIn](https://www.linkedin.com/in/konstantin-male%C5%A1evi%C4%87-b872b3277) · [Email](mailto:kolemalesevic7@gmail.com)
+[Site](https://konstantin-malesevic.vercel.app) · [LinkedIn](https://www.linkedin.com/in/konstantin-male%C5%A1evi%C4%87-b872b3277) · [Email](mailto:kolemalesevic7@gmail.com)
