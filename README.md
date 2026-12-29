@@ -1,26 +1,13 @@
-<a href="https://konstantin-malesevic.vercel.app">
+<a href="https://konstantin-malesevic.vercel.app/#garage">
   <picture>
-    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="figure/field-still-narrow.webp">
-    <source media="(prefers-reduced-motion: reduce)" srcset="figure/field-still.webp">
-    <source media="(max-width: 600px)" srcset="figure/field-narrow.webp">
-    <img src="figure/field.webp" width="100%" alt="Konstantin Malešević. The name appears in white out of blue and orange waves, a push from the left knocks it over letter by letter, and it recovers.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="figure/garage.jpg">
+    <img src="figure/garage.webp" width="100%" alt="Computer animation. Oak doors with brass gears open, a toy astronaut on a rover and a small car race through a workshop and bring the letters of the name Konstantin Malešević.">
   </picture>
 </a>
 
 I am a control engineer in Novi Sad, Serbia. I teach laboratory classes in Digital Control Systems and Optimization Methods at the Faculty of Technical Sciences, where I am also an M.Sc. student in Automatic Control.
 
-Every pixel above is a [simulated pendulum](figure/field.py), up to 340,000 of them. Only the ones inside my name have a controller, so the name stands up out of the chaos and recovers when it is pushed. The others are coupled to their neighbours by a weak drag, which keeps the waves smooth. On [my site](https://konstantin-malesevic.vercel.app) the simulation is live: you can push it yourself, or switch the controllers off.
-
-## The workshop
-
-<a href="https://konstantin-malesevic.vercel.app">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="figure/workshop.jpg">
-    <img src="figure/workshop.webp" width="100%" alt="Computer animation. In a large workshop white letters sort themselves into the name Konstantin Malešević, a rover brings a robot arm, and the arm puts the accents in place.">
-  </picture>
-</a>
-
-A rover, a small car, a conveyor and a robot arm put my name together. This is computer animation, made from the ideas of my projects. The whole film and more of the workshop are on [my site](https://konstantin-malesevic.vercel.app).
+**[Drive through my garage](https://konstantin-malesevic.vercel.app/#garage)**: 28 projects stand in it. Click one to go to it, and again to read how it works. The film above and the garage are computer animation, made in Blender from the ideas of the projects.
 
 ## One pendulum, up close
 
@@ -31,7 +18,7 @@ A rover, a small car, a conveyor and a robot arm put my name together. This is c
   <img src="figure/pendulum-light.svg" alt="Simulated inverted pendulum drawn as one stroke every 20 ms: it swings up, is caught upright after 2.6 s, recovers from a push at 4 s, falls after a harder push at 6.6 s and swings up again. Bars below show the control force.">
 </picture>
 
-The same controller, now with friction on the cart: it swings the pole up and balances it with a discrete LQR every 10 ms. It recovers from the first push. The second is too hard, so the pole falls and is swung up again. The horizontal axis is time, so the movement of the cart is not drawn. [Code](figure/pendulum.py).
+This is a simulated pole on a cart with friction. The controller swings the pole up and balances it with a discrete LQR every 10 ms. It recovers from the first push. The second is too hard, so the pole falls and is swung up again. The horizontal axis is time, so the movement of the cart is not drawn. [Code](figure/pendulum.py).
 
 ## Digital control with hardware in the loop
 
