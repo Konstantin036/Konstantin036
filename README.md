@@ -1,13 +1,13 @@
 <a href="https://konstantin-malesevic.vercel.app/#garage">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="figure/garage.jpg">
-    <img src="figure/garage.webp" width="100%" alt="Computer animation. Oak doors with brass gears open, a toy astronaut on a rover and a small car race through a workshop and bring the letters of the name Konstantin Malešević.">
+    <img src="figure/garage.webp" width="100%" alt="Computer animation. A toy astronaut on a rover and a small car race across a desert at sunset, through a gate with brass gears into a workshop, and bring the letters of the name Konstantin Malešević.">
   </picture>
 </a>
 
 I am a control engineer in Novi Sad, Serbia. I teach laboratory classes in Digital Control Systems and Optimization Methods at the Faculty of Technical Sciences, where I am also an M.Sc. student in Automatic Control.
 
-**[Drive through my garage](https://konstantin-malesevic.vercel.app/#garage)**: 28 projects stand in it. Click one to go to it, and again to read how it works. The film above and the garage are computer animation, made in Blender from the ideas of the projects.
+**[Drive through my garage](https://konstantin-malesevic.vercel.app/#garage)**: 29 projects stand in it. Click one to go to it, and again to read how it works. The film above and the garage are computer animation, made in Blender from the ideas of the projects.
 
 ## One pendulum, up close
 
