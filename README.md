@@ -1,7 +1,7 @@
 <a href="https://konstantin-malesevic.vercel.app/#garage">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="figure/garage.jpg">
-    <img src="figure/garage.webp" width="100%" alt="Computer animation. A toy astronaut on a rover and a small car race across a desert at sunset, through a gate with brass gears into a workshop, and bring the letters of the name Konstantin Malešević.">
+    <img src="figure/garage.webp" width="100%" alt="Computer animation. An eagle flies over a desert at sunset, dives and circles a toy astronaut on a rover and a small car. They race through a gate with brass gears into a workshop and bring the letters of the name Konstantin Malešević.">
   </picture>
 </a>
 
